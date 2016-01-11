@@ -1,3 +1,5 @@
 [How to setup GitHub account and start to contribute] (http://www.cnblogs.com/wenber/p/3630921.html)
 
 You may want to install Enthought Canopy Python distribution (pandas and other data analysis libraries included) for development environment, download Enthought Canopy [here](https://store.enthought.com/downloads/#default)
+
+For IDE, you can choose any of your favorite IDE e.g. Eclipse with plugin pyDev and git plugin. or vim + python.vim
