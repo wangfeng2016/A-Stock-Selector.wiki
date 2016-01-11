@@ -22,7 +22,7 @@ Data APIs
 
 Data Storage
 
-There are two options for how to store data retrieved, option 1 is to use redis which is a in-memory nosql database with high performance, the other option is store data into files (csv) and load into in-memory arrays for data manipulation and model calculation.
+There are two options for storing data retrieved, option 1 is to use redis which is a in-memory nosql database with high performance, the other option is store data into files (csv) and load into in-memory arrays for data manipulation and model calculation.
 
 The following are based on option 2
 
