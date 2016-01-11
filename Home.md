@@ -6,7 +6,7 @@ List of pages
 ## 1 background
 ## 2 goal
 ## 3 modules
-### 3.1 data preparation
+### 3.1 [data preparation] (https://github.com/wangfeng2016/A-Stock-Selector/wiki/Module-Data-Preparation)
 ### 3.2 [selector models](https://github.com/wangfeng2016/A-Stock-Selector/wiki/Module-selector-models) 
 ### 3.3 selector executor
 ## 4 [dependencies](https://github.com/wangfeng2016/A-Stock-Selector/wiki/Packages-that-the-project-depend-on)
