@@ -6,4 +6,4 @@
 
 * Please use Camel Case for naming convention
 
-* Please make a new branch or fork project to your account space to make modifications, and request a pull back to original branch afterwards. 
+* Avoid conflict among multiple developers, please make a new branch or fork project to your account space to make modifications, and request a pull back to original branch afterwards. 
