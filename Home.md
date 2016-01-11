@@ -2,7 +2,7 @@ Welcome to the A-Stock-Selector wiki!
 
 List of pages
 
-## 0 How to contribute to this project
+## 0 [How to contribute to this project] (https://github.com/wangfeng2016/A-Stock-Selector/wiki/How-to-contribute-to-this-project)
 ## 1 background
 ## 2 goal
 ## 3 modules
