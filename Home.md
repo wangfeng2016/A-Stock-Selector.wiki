@@ -5,7 +5,9 @@ List of pages
 ## 1 background
 ## 2 goal
 ## 3 modules
-### 1 data preparation
-### 2 selector models 
-### 3 selector executor
-## 4 references
+### 3.1 data preparation
+### 3.2 selector models 
+### 3.3 selector executor
+## 4 dependencies
+## 5 reference
+## 6 misc
