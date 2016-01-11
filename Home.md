@@ -6,7 +6,7 @@ List of pages
 ## 2 goal
 ## 3 modules
 ### 3.1 data preparation
-### 3.2 selector models 
+### 3.2 [selector models](fff) 
 ### 3.3 selector executor
 ## 4 dependencies
 ## 5 reference
