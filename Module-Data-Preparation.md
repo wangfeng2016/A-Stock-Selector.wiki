@@ -17,3 +17,18 @@ Data APIs
 * **string getStockNameByCode()**              根据股票代码获得股票名称
 * **array getQuoteByCode()**                   根据给定的代码获得该股票的开、高、低、收价格和成交量，结果放在数组中
 * **array getHistoryQuoteByCode()**            根据给定的代码和日期，获得该股票该日期的开、高、低、收价格和成交量，结果放在数组中
+
+---
+
+Data Storage
+
+There are two options for how to store data retrieved, option 1 is to use redis which is a in-memory nosql database with high performance, the other option is store data into files (csv) and load into in-memory arrays for data manipulation and model calculation.
+
+The following are based on option 2
+
+Name and format of each data files
+
+* **basicInfo.csv** 这个文件保存所有股票的基本信息
+* **finance.csv** 这个文件保存所有股票的财务信息
+* **quote.sh000001.csv** 这个文件保存上海市场代码为600001的股票的历史行情数据
+
